@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on **elporing JavaScript**
 
-- 🌱 I’m currently learning **Full Stack Development**
+- 🌱 I’m currently learning **Web Development**
 
 - 📫 How to reach me **khairulashik124@gmail.com**
 
