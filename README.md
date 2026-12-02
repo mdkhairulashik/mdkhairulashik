@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Md. Khairul Ashik</h1>
+<h1 align="center">Hi 👋, I'm MD. KHAIRUL ASHIK</h1>
 <h3 align="center">A Aspiring Full Stack Developer from Bangladesh</h3>
 
 - 🔭 I’m currently working on **exploring JavaScript**
